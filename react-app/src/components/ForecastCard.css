@@ -1,0 +1,124 @@
+.forecast-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.forecast-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.forecast-date {
+  margin-bottom: 15px;
+}
+
+.day-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.month-day {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.forecast-weather-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.forecast-description {
+  font-size: 14px;
+  margin-bottom: 15px;
+  opacity: 0.95;
+  font-weight: 500;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.forecast-temps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.temp-max,
+.temp-min {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.temp-label {
+  font-size: 11px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.temp-value {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.temp-divider {
+  width: 1px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.forecast-precipitation {
+  font-size: 12px;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  margin-top: auto;
+  width: 100%;
+}
+
+@media (max-width: 576px) {
+  .forecast-card {
+    padding: 15px;
+  }
+
+  .forecast-weather-icon {
+    font-size: 40px;
+  }
+
+  .temp-value {
+    font-size: 18px;
+  }
+
+  .day-name {
+    font-size: 14px;
+  }
+}
